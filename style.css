@@ -2,11 +2,11 @@
 
 body {
     background: #fff;
-    color: #000;
+    color: #222;
     font-family: "Inter", sans-serif;
     font-size: 15px;
     line-height: 1.5;
-    font-weight: 400;
+    font-weight: 350;
     min-height: 100vh;
     display: flex;
     -webkit-font-smoothing: antialiased;
@@ -21,15 +21,15 @@ body {
 }
 
 a {
-    color: #000;
-    text-decoration-color: #000;
+    color: #222;
+    text-decoration-color: #222;
     text-decoration-thickness: 1px;
     text-underline-offset: 1.5px;
 }
 
 a:hover {
-    color: #000;
-    text-decoration-color: #000;
+    color: #222;
+    text-decoration-color: #222;
     text-decoration-thickness: 2px;
     text-underline-offset: 1.5px;
 }
@@ -39,24 +39,24 @@ p {
 }
 
 h1 {
-    font-weight: 400;
-    font-size: 21px;
+    font-weight: 550;
+    font-size: 19px;
     margin-bottom: 0;
 }
 
 h2 {
-    font-weight: 400;
-    font-size: 18px;
+    font-weight: 550;
+    font-size: 17px;
     margin-bottom: 0;
     margin-top: 0;
 }
 
 .paper {
-    font-weight: 400;
+    font-weight: 350;
 }
 
 .journal {
-    font-weight: 600;
+    font-weight: 350;
     font-style: italic;
     margin-bottom: 40px;
 }
@@ -81,6 +81,7 @@ ul {
 
 li {
     margin-bottom: 20px;
+    line-height: 1.7;
 }
 
 hr {
