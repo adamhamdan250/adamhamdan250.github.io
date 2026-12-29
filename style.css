@@ -6,7 +6,7 @@ body {
     font-family: "Inter", sans-serif;
     font-size: 15px;
     line-height: 1.5;
-    font-weight: 350;
+    font-weight: 400;
     min-height: 100vh;
     display: flex;
     -webkit-font-smoothing: antialiased;
@@ -52,11 +52,11 @@ h2 {
 }
 
 .paper {
-    font-weight: 350;
+    font-weight: 400;
 }
 
 .journal {
-    font-weight: 350;
+    font-weight: 400;
     font-style: italic;
     margin-bottom: 40px;
 }
